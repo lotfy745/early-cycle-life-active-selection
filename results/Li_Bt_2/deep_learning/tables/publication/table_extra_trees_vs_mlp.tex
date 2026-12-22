@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Cross-batch comparison between the feature-based Extra Trees and MLP models.}
+\label{tab:extra_trees_vs_mlp}
+\begin{tabular}{lrrrrrrrl}
+\toprule
+test_batch & extra_trees_mae & extra_trees_rmse & extra_trees_r2 & mlp_mae & mlp_rmse & mlp_r2 & mlp_mae_change_percent & best_model_mae \\
+\midrule
+batch1 & 186.962 & 333.301 & 0.291 & 429.625 & 555.478 & -1.024 & -129.793 & Extra Trees \\
+batch2 & 325.486 & 336.466 & -18.650 & 266.181 & 278.530 & -13.040 & 18.220 & MLP \\
+batch3 & 228.955 & 331.379 & -0.183 & 317.359 & 421.250 & -0.918 & -38.612 & Extra Trees \\
+\bottomrule
+\end{tabular}
+\end{table}

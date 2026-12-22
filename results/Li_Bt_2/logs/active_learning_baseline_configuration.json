@@ -1,0 +1,37 @@
+{
+  "input": "/mnt/e/Li_Ion_Battary_3/active_cell_battery_project/data/processed/stanford_active_learning_features.csv",
+  "n_cells": 124,
+  "n_features": 148,
+  "drop_features": [
+    "chargetime_max",
+    "chargetime_range",
+    "chargetime_std",
+    "first_cycle_duration",
+    "tenth_cycle_duration"
+  ],
+  "methods": [
+    "random",
+    "uncertainty",
+    "diversity",
+    "hybrid"
+  ],
+  "test_batches": [
+    "batch1",
+    "batch2",
+    "batch3"
+  ],
+  "budget_fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "n_repeats": 20,
+  "initial_fraction": 0.1,
+  "acquisition_batch_size": 3,
+  "hybrid_lambda": 0.5,
+  "random_seed": 2026
+}

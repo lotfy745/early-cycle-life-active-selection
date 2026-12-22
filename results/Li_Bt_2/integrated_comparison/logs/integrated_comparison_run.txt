@@ -1,0 +1,37 @@
+====================================================================================
+INTEGRATED ACTIVE-LEARNING COMPARISON COMPLETE
+====================================================================================
+Feature metrics: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/active_learning_baseline_metrics.csv
+Deep metrics: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_active_learning/tables/deep_active_learning_metrics.csv
+Summary: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/integrated_comparison/tables/feature_vs_deep_active_summary.csv
+Statistics: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/integrated_comparison/tables/paired_statistics.csv
+LaTeX table: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/integrated_comparison/tables/integrated_comparison.tex
+Figures: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/integrated_comparison/figures
+
+Integrated comparison:
+test_batch  target_budget  feature_fraction  deep_fraction feature_best_method deep_best_method  feature_mae_mean  deep_mae_mean  deep_gain_percent best_framework
+    batch1           0.20          0.204819       0.204819         uncertainty           random        194.037479     226.108439         -16.528229  feature_based
+    batch1           0.30          0.301205       0.301205         uncertainty      uncertainty        187.589332     188.809336          -0.650359  feature_based
+    batch1           0.40          0.409639       0.397590              hybrid latent_diversity        184.196597     176.906951           3.957536    deep_latent
+    batch1           0.50          0.506024       0.506024         uncertainty    latent_hybrid        181.130561     173.836696           4.026855    deep_latent
+    batch1           0.75          0.759036       0.746988         uncertainty      uncertainty        183.530350     195.528707          -6.537533  feature_based
+    batch2           0.20          0.209877       0.197531              random latent_diversity        404.306476     240.045322          40.627881    deep_latent
+    batch2           0.30          0.308642       0.296296              random    latent_hybrid        375.967365     235.600299          37.334907    deep_latent
+    batch2           0.40          0.407407       0.395062              random      uncertainty        365.998966     227.844425          37.747249    deep_latent
+    batch2           0.50          0.506173       0.493827              random latent_diversity        355.183205     222.415710          37.380004    deep_latent
+    batch2           0.75          0.753086       0.753086           diversity latent_diversity        335.681337     203.609106          39.344526    deep_latent
+    batch3           0.20          0.202381       0.202381         uncertainty    latent_hybrid        214.480556     306.829969         -43.057242  feature_based
+    batch3           0.30          0.309524       0.297619         uncertainty           random        206.881799     244.976944         -18.413966  feature_based
+    batch3           0.40          0.404762       0.404762         uncertainty latent_diversity        215.645227     236.680568          -9.754606  feature_based
+    batch3           0.50          0.500000       0.500000         uncertainty           random        216.104761     205.497484           4.908396    deep_latent
+    batch3           0.75          0.750000       0.750000         uncertainty           random        223.101228     194.118661          12.990770    deep_latent
+
+Globally Holm-significant framework comparisons:
+test_batch  target_budget feature_best_method deep_best_method  deep_gain_percent  p_holm_global      direction
+    batch2           0.20              random latent_diversity          40.627881       0.000294    deep_better
+    batch2           0.30              random    latent_hybrid          37.334907       0.000029    deep_better
+    batch2           0.40              random      uncertainty          37.747249       0.000029    deep_better
+    batch2           0.50              random latent_diversity          37.380004       0.000029    deep_better
+    batch2           0.75           diversity latent_diversity          39.344526       0.000029    deep_better
+    batch3           0.20         uncertainty    latent_hybrid         -43.057242       0.001678 feature_better
+    batch3           0.75         uncertainty           random          12.990770       0.028376    deep_better

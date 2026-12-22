@@ -1,0 +1,17 @@
+
+===== check | 2026-12-08 16:18:15 =====
+Python 3.12.16 | NumPy 2.4.6 | pandas 3.0.3 | SciPy 1.17.1 | scikit-learn 1.9.0 | PyTorch 2.12.0+cu130
+GPU: Quadro RTX 5000
+found   data/processed/stanford_active_learning_features.csv
+found   data/processed/stanford_mit_1dcnn_curves.npz
+found   data/interim/stanford_mit/batch1.pkl
+found   data/interim/stanford_mit/batch2.pkl
+found   data/interim/stanford_mit/batch3.pkl
+found   results/Li_Bt_2/tables/active_learning_baseline_metrics.csv
+
+Repeating three of the old runs with the OLD input (held-out batch 1):
+  repeat 0: MAE now   214.71 | stored   214.71 | best epoch now  97 | stored  97
+  repeat 1: MAE now   237.27 | stored   237.27 | best epoch now  42 | stored  42
+  repeat 2: MAE now   229.46 | stored   229.46 | best epoch now  26 | stored  26
+Largest difference: 0.000 cycles. The old runs are reproduced.
+===== check finished in 1.3 min =====

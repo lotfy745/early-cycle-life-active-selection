@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Best deep active cell-selection strategy at each intermediate labeling budget.}
+\label{tab:deep_active_best_methods}
+\begin{tabular}{lrrlcc}
+\toprule
+Held-out batch & Budget & Selected cells & Best method & MAE (cycles) & Gain vs. random \\
+\midrule
+Batch 1 & 20\% & 17 & Random & 226.11 $\pm$ 45.61 & 0.00\% \\
+Batch 1 & 30\% & 25 & Uncertainty & 188.81 $\pm$ 27.89 & 12.37\% \\
+Batch 1 & 40\% & 33 & Latent diversity & 176.91 $\pm$ 27.07 & 8.89\% \\
+Batch 1 & 50\% & 42 & Latent hybrid & 173.84 $\pm$ 37.70 & 20.46\% \\
+Batch 1 & 75\% & 62 & Uncertainty & 195.53 $\pm$ 29.62 & 0.35\% \\
+Batch 2 & 20\% & 16 & Latent diversity & 240.05 $\pm$ 91.33 & 42.33\% \\
+Batch 2 & 30\% & 24 & Latent hybrid & 235.60 $\pm$ 46.16 & 23.08\% \\
+Batch 2 & 40\% & 32 & Uncertainty & 227.84 $\pm$ 41.53 & 12.34\% \\
+Batch 2 & 50\% & 40 & Latent diversity & 222.42 $\pm$ 33.30 & 12.61\% \\
+Batch 2 & 75\% & 61 & Latent diversity & 203.61 $\pm$ 23.76 & 8.29\% \\
+Batch 3 & 20\% & 17 & Latent hybrid & 306.83 $\pm$ 74.04 & 3.39\% \\
+Batch 3 & 30\% & 25 & Random & 244.98 $\pm$ 57.75 & 0.00\% \\
+Batch 3 & 40\% & 34 & Latent diversity & 236.68 $\pm$ 48.82 & 4.27\% \\
+Batch 3 & 50\% & 42 & Random & 205.50 $\pm$ 48.66 & 0.00\% \\
+Batch 3 & 75\% & 63 & Random & 194.12 $\pm$ 29.70 & 0.00\% \\
+\bottomrule
+\end{tabular}
+\end{table}

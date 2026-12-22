@@ -1,0 +1,36 @@
+Python 3.10.12 | NumPy 2.2.6 | pandas 2.3.3 | SciPy 1.15.3
+
+Linear model, all source cells:
+test_batch     mae    rmse     r2   mape
+    batch1 148.722 181.112  0.791 16.338
+    batch2 136.287 147.056 -2.753 30.234
+    batch3 125.965 192.694  0.600 11.630
+
+Linear model, mean MAE:
+method             random  uncertainty  diversity  hybrid
+test_batch budget                                        
+batch1     0.10     158.8        158.8      158.8   158.8
+           0.20     158.9        140.1      140.9   137.6
+           0.30     150.2        127.8      135.7   130.9
+           0.40     148.3        130.3      135.0   131.8
+           0.50     149.5        133.1      139.1   135.1
+           0.75     149.6        141.1      144.8   143.5
+           1.00     148.7        148.7      148.7   148.7
+batch2     0.10     130.9        130.9      130.9   130.9
+           0.20     131.1        143.2      136.8   140.5
+           0.30     133.7        150.5      144.1   146.5
+           0.40     135.0        147.4      144.9   151.3
+           0.50     134.2        143.9      143.3   148.8
+           0.75     136.8        141.1      140.9   143.2
+           1.00     136.3        136.3      136.3   136.3
+batch3     0.10     151.9        151.9      151.9   151.9
+           0.20     138.4        129.9      130.7   130.5
+           0.30     136.5        126.8      126.5   126.7
+           0.40     131.1        125.6      126.3   126.3
+           0.50     130.0        125.7      125.9   125.9
+           0.75     127.2        125.8      126.0   125.9
+           1.00     126.0        126.0      126.0   126.0
+
+extra_trees: 63 two-sided tests, 6 significant gains, 0 significant losses
+cnn: 63 two-sided tests, 3 significant gains, 0 significant losses
+linear: 63 two-sided tests, 21 significant gains, 3 significant losses

@@ -1,0 +1,160 @@
+
+===== analyze | 2026-12-08 17:50:24 =====
+================================================================================
+DEEP ACTIVE LEARNING ANALYSIS COMPLETE
+================================================================================
+Summary: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_active_learning/analysis/tables/deep_active_performance_summary.csv
+Best methods: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_active_learning/analysis/tables/best_method_by_batch_and_budget.csv
+Statistics: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_active_learning/analysis/tables/paired_statistics_vs_random.csv
+Significant results: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_active_learning/analysis/tables/significant_improvements_vs_random.csv
+Report: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_active_learning/analysis/logs/deep_active_learning_analysis.txt
+Figures: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_active_learning/analysis/figures
+
+Best intermediate-budget results:
+test_batch  nominal_budget      best_method  best_mae_mean  gain_vs_random_percent
+    batch1            0.20    latent_hybrid     226.399768                4.778286
+    batch1            0.30    latent_hybrid     194.351891               15.700187
+    batch1            0.40 latent_diversity     183.544361                8.074488
+    batch1            0.50    latent_hybrid     184.351001               22.545856
+    batch1            0.75      uncertainty     206.236349                9.205010
+    batch2            0.20 latent_diversity     234.997284               34.573745
+    batch2            0.30 latent_diversity     218.787033               22.842052
+    batch2            0.40      uncertainty     215.170020               18.841428
+    batch2            0.50      uncertainty     220.146445               10.589575
+    batch2            0.75    latent_hybrid     224.619038                2.474541
+    batch3            0.20      uncertainty     316.949595                3.202262
+    batch3            0.30 latent_diversity     233.072097                4.090565
+    batch3            0.40    latent_hybrid     243.346781                3.614784
+    batch3            0.50    latent_hybrid     203.975797               17.256662
+    batch3            0.75    latent_hybrid     197.975289                3.279934
+
+Globally Holm-significant improvements over random:
+test_batch  nominal_budget           method  mae_gain_cycles  mae_gain_percent  p_holm_global
+    batch2             0.2      uncertainty       102.948100         28.662070       0.030401
+    batch2             0.2 latent_diversity       124.181589         34.573745       0.043165
+    batch2             0.2    latent_hybrid       122.218259         34.027129       0.036304
+====================================================================================
+INTEGRATED ACTIVE-LEARNING COMPARISON COMPLETE
+====================================================================================
+Feature metrics: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2/tables/active_learning_baseline_metrics.csv
+Deep metrics: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_active_learning/tables/deep_active_learning_metrics.csv
+Summary: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/integrated_comparison/tables/feature_vs_deep_active_summary.csv
+Statistics: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/integrated_comparison/tables/paired_statistics.csv
+LaTeX table: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/integrated_comparison/tables/integrated_comparison.tex
+Figures: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/integrated_comparison/figures
+
+Integrated comparison:
+test_batch  target_budget  feature_fraction  deep_fraction feature_best_method deep_best_method  feature_mae_mean  deep_mae_mean  deep_gain_percent best_framework
+    batch1           0.20          0.204819       0.204819         uncertainty    latent_hybrid        194.037479     226.399768         -16.678370  feature_based
+    batch1           0.30          0.301205       0.301205         uncertainty    latent_hybrid        187.589332     194.351891          -3.604980  feature_based
+    batch1           0.40          0.409639       0.397590              hybrid latent_diversity        184.196597     183.544361           0.354098    deep_latent
+    batch1           0.50          0.506024       0.506024         uncertainty    latent_hybrid        181.130561     184.351001          -1.777966  feature_based
+    batch1           0.75          0.759036       0.746988         uncertainty      uncertainty        183.530350     206.236349         -12.371795  feature_based
+    batch2           0.20          0.209877       0.197531              random latent_diversity        404.306476     234.997284          41.876448    deep_latent
+    batch2           0.30          0.308642       0.296296              random latent_diversity        375.967365     218.787033          41.806908    deep_latent
+    batch2           0.40          0.407407       0.395062              random      uncertainty        365.998966     215.170020          41.210211    deep_latent
+    batch2           0.50          0.506173       0.493827              random      uncertainty        355.183205     220.146445          38.018904    deep_latent
+    batch2           0.75          0.753086       0.753086           diversity    latent_hybrid        335.681337     224.619038          33.085634    deep_latent
+    batch3           0.20          0.202381       0.202381         uncertainty      uncertainty        214.480556     316.949595         -47.775444  feature_based
+    batch3           0.30          0.309524       0.297619         uncertainty latent_diversity        206.881799     233.072097         -12.659547  feature_based
+    batch3           0.40          0.404762       0.404762         uncertainty    latent_hybrid        215.645227     243.346781         -12.845893  feature_based
+    batch3           0.50          0.500000       0.500000         uncertainty    latent_hybrid        216.104761     203.975797           5.612539    deep_latent
+    batch3           0.75          0.750000       0.750000         uncertainty    latent_hybrid        223.101228     197.975289          11.262125    deep_latent
+
+Globally Holm-significant framework comparisons:
+test_batch  target_budget feature_best_method deep_best_method  deep_gain_percent  p_holm_global      direction
+    batch2           0.20              random latent_diversity          41.876448       0.000210    deep_better
+    batch2           0.30              random latent_diversity          41.806908       0.000029    deep_better
+    batch2           0.40              random      uncertainty          41.210211       0.000029    deep_better
+    batch2           0.50              random      uncertainty          38.018904       0.000029    deep_better
+    batch2           0.75           diversity    latent_hybrid          33.085634       0.000029    deep_better
+    batch3           0.20         uncertainty      uncertainty         -47.775444       0.000477 feature_better
+    batch3           0.75         uncertainty    latent_hybrid          11.262125       0.009150    deep_better
+
+Mean MAE with the old and the aligned input:
+test_batch  nominal_budget           method  old_input  aligned_input
+    batch1            0.10 latent_diversity     258.10         291.55
+    batch1            0.10    latent_hybrid     258.10         291.55
+    batch1            0.10           random     258.10         291.55
+    batch1            0.10      uncertainty     258.10         291.55
+    batch1            0.20 latent_diversity     238.51         246.64
+    batch1            0.20    latent_hybrid     239.43         226.40
+    batch1            0.20           random     226.11         237.76
+    batch1            0.20      uncertainty     239.66         234.80
+    batch1            0.30 latent_diversity     225.03         220.69
+    batch1            0.30    latent_hybrid     190.52         194.35
+    batch1            0.30           random     215.45         230.55
+    batch1            0.30      uncertainty     188.81         217.85
+    batch1            0.40 latent_diversity     176.91         183.54
+    batch1            0.40    latent_hybrid     187.63         186.52
+    batch1            0.40           random     194.17         199.67
+    batch1            0.40      uncertainty     181.63         186.67
+    batch1            0.50 latent_diversity     189.62         212.77
+    batch1            0.50    latent_hybrid     173.84         184.35
+    batch1            0.50           random     218.55         238.01
+    batch1            0.50      uncertainty     176.51         186.39
+    batch1            0.75 latent_diversity     200.30         222.58
+    batch1            0.75    latent_hybrid     196.39         216.37
+    batch1            0.75           random     196.22         227.15
+    batch1            0.75      uncertainty     195.53         206.24
+    batch1            1.00 latent_diversity     212.21         235.05
+    batch1            1.00    latent_hybrid     212.21         235.05
+    batch1            1.00           random     212.21         235.05
+    batch1            1.00      uncertainty     212.21         235.05
+    batch2            0.10 latent_diversity     422.95         449.46
+    batch2            0.10    latent_hybrid     422.95         449.46
+    batch2            0.10           random     422.95         449.46
+    batch2            0.10      uncertainty     422.95         449.46
+    batch2            0.20 latent_diversity     240.05         235.00
+    batch2            0.20    latent_hybrid     253.79         236.96
+    batch2            0.20           random     416.24         359.18
+    batch2            0.20      uncertainty     262.87         256.23
+    batch2            0.30 latent_diversity     239.71         218.79
+    batch2            0.30    latent_hybrid     235.60         230.47
+    batch2            0.30           random     306.31         283.56
+    batch2            0.30      uncertainty     253.54         244.66
+    batch2            0.40 latent_diversity     256.10         223.21
+    batch2            0.40    latent_hybrid     231.59         228.38
+    batch2            0.40           random     259.91         265.12
+    batch2            0.40      uncertainty     227.84         215.17
+    batch2            0.50 latent_diversity     222.42         234.74
+    batch2            0.50    latent_hybrid     237.17         222.45
+    batch2            0.50           random     254.50         246.22
+    batch2            0.50      uncertainty     234.52         220.15
+    batch2            0.75 latent_diversity     203.61         241.32
+    batch2            0.75    latent_hybrid     214.56         224.62
+    batch2            0.75           random     222.02         230.32
+    batch2            0.75      uncertainty     214.69         226.04
+    batch2            1.00 latent_diversity     216.63         237.80
+    batch2            1.00    latent_hybrid     216.63         237.80
+    batch2            1.00           random     216.63         237.80
+    batch2            1.00      uncertainty     216.63         237.80
+    batch3            0.10 latent_diversity     316.48         330.52
+    batch3            0.10    latent_hybrid     316.48         330.52
+    batch3            0.10           random     316.48         330.52
+    batch3            0.10      uncertainty     316.48         330.52
+    batch3            0.20 latent_diversity     318.13         329.61
+    batch3            0.20    latent_hybrid     306.83         349.33
+    batch3            0.20           random     317.61         327.43
+    batch3            0.20      uncertainty     323.68         316.95
+    batch3            0.30 latent_diversity     247.63         233.07
+    batch3            0.30    latent_hybrid     252.66         242.73
+    batch3            0.30           random     244.98         243.01
+    batch3            0.30      uncertainty     246.98         257.06
+    batch3            0.40 latent_diversity     236.68         248.78
+    batch3            0.40    latent_hybrid     248.41         243.35
+    batch3            0.40           random     247.24         252.47
+    batch3            0.40      uncertainty     258.19         245.21
+    batch3            0.50 latent_diversity     210.70         213.48
+    batch3            0.50    latent_hybrid     216.30         203.98
+    batch3            0.50           random     205.50         246.52
+    batch3            0.50      uncertainty     217.76         212.51
+    batch3            0.75 latent_diversity     203.82         203.61
+    batch3            0.75    latent_hybrid     196.79         197.98
+    batch3            0.75           random     194.12         204.69
+    batch3            0.75      uncertainty     203.12         198.94
+    batch3            1.00 latent_diversity     183.38         190.78
+    batch3            1.00    latent_hybrid     183.38         190.78
+    batch3            1.00           random     183.38         190.78
+    batch3            1.00      uncertainty     183.38         190.78
+===== analyze finished in 0.5 min =====

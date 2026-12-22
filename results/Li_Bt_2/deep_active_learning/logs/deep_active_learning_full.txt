@@ -1,0 +1,302 @@
+================================================================================================
+DEEP ACTIVE CELL SELECTION WITH CNN LATENT REPRESENTATIONS
+================================================================================================
+Cells: 124
+Input shape: (124, 9, 1000)
+Latent dimension: 128
+Methods: ['random', 'uncertainty', 'latent_diversity', 'latent_hybrid']
+Budgets: [0.1, 0.2, 0.3, 0.4, 0.5, 0.75, 1.0]
+Repeats: 20
+MC passes: 20
+Device: cuda
+
+------------------------------------------------------------------------------------------------
+Held-out=batch1 | Pool=83 | Test=41 | Budgets=[8, 17, 25, 33, 42, 62, 83]
+Test=batch1 | Method=random           | Repeat=01/20
+Test=batch1 | Method=uncertainty      | Repeat=01/20
+Test=batch1 | Method=latent_diversity | Repeat=01/20
+Test=batch1 | Method=latent_hybrid    | Repeat=01/20
+Test=batch1 | Method=random           | Repeat=02/20
+Test=batch1 | Method=uncertainty      | Repeat=02/20
+Test=batch1 | Method=latent_diversity | Repeat=02/20
+Test=batch1 | Method=latent_hybrid    | Repeat=02/20
+Test=batch1 | Method=random           | Repeat=03/20
+Test=batch1 | Method=uncertainty      | Repeat=03/20
+Test=batch1 | Method=latent_diversity | Repeat=03/20
+Test=batch1 | Method=latent_hybrid    | Repeat=03/20
+Test=batch1 | Method=random           | Repeat=04/20
+Test=batch1 | Method=uncertainty      | Repeat=04/20
+Test=batch1 | Method=latent_diversity | Repeat=04/20
+Test=batch1 | Method=latent_hybrid    | Repeat=04/20
+Test=batch1 | Method=random           | Repeat=05/20
+Test=batch1 | Method=uncertainty      | Repeat=05/20
+Test=batch1 | Method=latent_diversity | Repeat=05/20
+Test=batch1 | Method=latent_hybrid    | Repeat=05/20
+Test=batch1 | Method=random           | Repeat=06/20
+Test=batch1 | Method=uncertainty      | Repeat=06/20
+Test=batch1 | Method=latent_diversity | Repeat=06/20
+Test=batch1 | Method=latent_hybrid    | Repeat=06/20
+Test=batch1 | Method=random           | Repeat=07/20
+Test=batch1 | Method=uncertainty      | Repeat=07/20
+Test=batch1 | Method=latent_diversity | Repeat=07/20
+Test=batch1 | Method=latent_hybrid    | Repeat=07/20
+Test=batch1 | Method=random           | Repeat=08/20
+Test=batch1 | Method=uncertainty      | Repeat=08/20
+Test=batch1 | Method=latent_diversity | Repeat=08/20
+Test=batch1 | Method=latent_hybrid    | Repeat=08/20
+Test=batch1 | Method=random           | Repeat=09/20
+Test=batch1 | Method=uncertainty      | Repeat=09/20
+Test=batch1 | Method=latent_diversity | Repeat=09/20
+Test=batch1 | Method=latent_hybrid    | Repeat=09/20
+Test=batch1 | Method=random           | Repeat=10/20
+Test=batch1 | Method=uncertainty      | Repeat=10/20
+Test=batch1 | Method=latent_diversity | Repeat=10/20
+Test=batch1 | Method=latent_hybrid    | Repeat=10/20
+Test=batch1 | Method=random           | Repeat=11/20
+Test=batch1 | Method=uncertainty      | Repeat=11/20
+Test=batch1 | Method=latent_diversity | Repeat=11/20
+Test=batch1 | Method=latent_hybrid    | Repeat=11/20
+Test=batch1 | Method=random           | Repeat=12/20
+Test=batch1 | Method=uncertainty      | Repeat=12/20
+Test=batch1 | Method=latent_diversity | Repeat=12/20
+Test=batch1 | Method=latent_hybrid    | Repeat=12/20
+Test=batch1 | Method=random           | Repeat=13/20
+Test=batch1 | Method=uncertainty      | Repeat=13/20
+Test=batch1 | Method=latent_diversity | Repeat=13/20
+Test=batch1 | Method=latent_hybrid    | Repeat=13/20
+Test=batch1 | Method=random           | Repeat=14/20
+Test=batch1 | Method=uncertainty      | Repeat=14/20
+Test=batch1 | Method=latent_diversity | Repeat=14/20
+Test=batch1 | Method=latent_hybrid    | Repeat=14/20
+Test=batch1 | Method=random           | Repeat=15/20
+Test=batch1 | Method=uncertainty      | Repeat=15/20
+Test=batch1 | Method=latent_diversity | Repeat=15/20
+Test=batch1 | Method=latent_hybrid    | Repeat=15/20
+Test=batch1 | Method=random           | Repeat=16/20
+Test=batch1 | Method=uncertainty      | Repeat=16/20
+Test=batch1 | Method=latent_diversity | Repeat=16/20
+Test=batch1 | Method=latent_hybrid    | Repeat=16/20
+Test=batch1 | Method=random           | Repeat=17/20
+Test=batch1 | Method=uncertainty      | Repeat=17/20
+Test=batch1 | Method=latent_diversity | Repeat=17/20
+Test=batch1 | Method=latent_hybrid    | Repeat=17/20
+Test=batch1 | Method=random           | Repeat=18/20
+Test=batch1 | Method=uncertainty      | Repeat=18/20
+Test=batch1 | Method=latent_diversity | Repeat=18/20
+Test=batch1 | Method=latent_hybrid    | Repeat=18/20
+Test=batch1 | Method=random           | Repeat=19/20
+Test=batch1 | Method=uncertainty      | Repeat=19/20
+Test=batch1 | Method=latent_diversity | Repeat=19/20
+Test=batch1 | Method=latent_hybrid    | Repeat=19/20
+Test=batch1 | Method=random           | Repeat=20/20
+Test=batch1 | Method=uncertainty      | Repeat=20/20
+Test=batch1 | Method=latent_diversity | Repeat=20/20
+Test=batch1 | Method=latent_hybrid    | Repeat=20/20
+
+------------------------------------------------------------------------------------------------
+Held-out=batch2 | Pool=81 | Test=43 | Budgets=[8, 16, 24, 32, 40, 61, 81]
+Test=batch2 | Method=random           | Repeat=01/20
+Test=batch2 | Method=uncertainty      | Repeat=01/20
+Test=batch2 | Method=latent_diversity | Repeat=01/20
+Test=batch2 | Method=latent_hybrid    | Repeat=01/20
+Test=batch2 | Method=random           | Repeat=02/20
+Test=batch2 | Method=uncertainty      | Repeat=02/20
+Test=batch2 | Method=latent_diversity | Repeat=02/20
+Test=batch2 | Method=latent_hybrid    | Repeat=02/20
+Test=batch2 | Method=random           | Repeat=03/20
+Test=batch2 | Method=uncertainty      | Repeat=03/20
+Test=batch2 | Method=latent_diversity | Repeat=03/20
+Test=batch2 | Method=latent_hybrid    | Repeat=03/20
+Test=batch2 | Method=random           | Repeat=04/20
+Test=batch2 | Method=uncertainty      | Repeat=04/20
+Test=batch2 | Method=latent_diversity | Repeat=04/20
+Test=batch2 | Method=latent_hybrid    | Repeat=04/20
+Test=batch2 | Method=random           | Repeat=05/20
+Test=batch2 | Method=uncertainty      | Repeat=05/20
+Test=batch2 | Method=latent_diversity | Repeat=05/20
+Test=batch2 | Method=latent_hybrid    | Repeat=05/20
+Test=batch2 | Method=random           | Repeat=06/20
+Test=batch2 | Method=uncertainty      | Repeat=06/20
+Test=batch2 | Method=latent_diversity | Repeat=06/20
+Test=batch2 | Method=latent_hybrid    | Repeat=06/20
+Test=batch2 | Method=random           | Repeat=07/20
+Test=batch2 | Method=uncertainty      | Repeat=07/20
+Test=batch2 | Method=latent_diversity | Repeat=07/20
+Test=batch2 | Method=latent_hybrid    | Repeat=07/20
+Test=batch2 | Method=random           | Repeat=08/20
+Test=batch2 | Method=uncertainty      | Repeat=08/20
+Test=batch2 | Method=latent_diversity | Repeat=08/20
+Test=batch2 | Method=latent_hybrid    | Repeat=08/20
+Test=batch2 | Method=random           | Repeat=09/20
+Test=batch2 | Method=uncertainty      | Repeat=09/20
+Test=batch2 | Method=latent_diversity | Repeat=09/20
+Test=batch2 | Method=latent_hybrid    | Repeat=09/20
+Test=batch2 | Method=random           | Repeat=10/20
+Test=batch2 | Method=uncertainty      | Repeat=10/20
+Test=batch2 | Method=latent_diversity | Repeat=10/20
+Test=batch2 | Method=latent_hybrid    | Repeat=10/20
+Test=batch2 | Method=random           | Repeat=11/20
+Test=batch2 | Method=uncertainty      | Repeat=11/20
+Test=batch2 | Method=latent_diversity | Repeat=11/20
+Test=batch2 | Method=latent_hybrid    | Repeat=11/20
+Test=batch2 | Method=random           | Repeat=12/20
+Test=batch2 | Method=uncertainty      | Repeat=12/20
+Test=batch2 | Method=latent_diversity | Repeat=12/20
+Test=batch2 | Method=latent_hybrid    | Repeat=12/20
+Test=batch2 | Method=random           | Repeat=13/20
+Test=batch2 | Method=uncertainty      | Repeat=13/20
+Test=batch2 | Method=latent_diversity | Repeat=13/20
+Test=batch2 | Method=latent_hybrid    | Repeat=13/20
+Test=batch2 | Method=random           | Repeat=14/20
+Test=batch2 | Method=uncertainty      | Repeat=14/20
+Test=batch2 | Method=latent_diversity | Repeat=14/20
+Test=batch2 | Method=latent_hybrid    | Repeat=14/20
+Test=batch2 | Method=random           | Repeat=15/20
+Test=batch2 | Method=uncertainty      | Repeat=15/20
+Test=batch2 | Method=latent_diversity | Repeat=15/20
+Test=batch2 | Method=latent_hybrid    | Repeat=15/20
+Test=batch2 | Method=random           | Repeat=16/20
+Test=batch2 | Method=uncertainty      | Repeat=16/20
+Test=batch2 | Method=latent_diversity | Repeat=16/20
+Test=batch2 | Method=latent_hybrid    | Repeat=16/20
+Test=batch2 | Method=random           | Repeat=17/20
+Test=batch2 | Method=uncertainty      | Repeat=17/20
+Test=batch2 | Method=latent_diversity | Repeat=17/20
+Test=batch2 | Method=latent_hybrid    | Repeat=17/20
+Test=batch2 | Method=random           | Repeat=18/20
+Test=batch2 | Method=uncertainty      | Repeat=18/20
+Test=batch2 | Method=latent_diversity | Repeat=18/20
+Test=batch2 | Method=latent_hybrid    | Repeat=18/20
+Test=batch2 | Method=random           | Repeat=19/20
+Test=batch2 | Method=uncertainty      | Repeat=19/20
+Test=batch2 | Method=latent_diversity | Repeat=19/20
+Test=batch2 | Method=latent_hybrid    | Repeat=19/20
+Test=batch2 | Method=random           | Repeat=20/20
+Test=batch2 | Method=uncertainty      | Repeat=20/20
+Test=batch2 | Method=latent_diversity | Repeat=20/20
+Test=batch2 | Method=latent_hybrid    | Repeat=20/20
+
+------------------------------------------------------------------------------------------------
+Held-out=batch3 | Pool=84 | Test=40 | Budgets=[8, 17, 25, 34, 42, 63, 84]
+Test=batch3 | Method=random           | Repeat=01/20
+Test=batch3 | Method=uncertainty      | Repeat=01/20
+Test=batch3 | Method=latent_diversity | Repeat=01/20
+Test=batch3 | Method=latent_hybrid    | Repeat=01/20
+Test=batch3 | Method=random           | Repeat=02/20
+Test=batch3 | Method=uncertainty      | Repeat=02/20
+Test=batch3 | Method=latent_diversity | Repeat=02/20
+Test=batch3 | Method=latent_hybrid    | Repeat=02/20
+Test=batch3 | Method=random           | Repeat=03/20
+Test=batch3 | Method=uncertainty      | Repeat=03/20
+Test=batch3 | Method=latent_diversity | Repeat=03/20
+Test=batch3 | Method=latent_hybrid    | Repeat=03/20
+Test=batch3 | Method=random           | Repeat=04/20
+Test=batch3 | Method=uncertainty      | Repeat=04/20
+Test=batch3 | Method=latent_diversity | Repeat=04/20
+Test=batch3 | Method=latent_hybrid    | Repeat=04/20
+Test=batch3 | Method=random           | Repeat=05/20
+Test=batch3 | Method=uncertainty      | Repeat=05/20
+Test=batch3 | Method=latent_diversity | Repeat=05/20
+Test=batch3 | Method=latent_hybrid    | Repeat=05/20
+Test=batch3 | Method=random           | Repeat=06/20
+Test=batch3 | Method=uncertainty      | Repeat=06/20
+Test=batch3 | Method=latent_diversity | Repeat=06/20
+Test=batch3 | Method=latent_hybrid    | Repeat=06/20
+Test=batch3 | Method=random           | Repeat=07/20
+Test=batch3 | Method=uncertainty      | Repeat=07/20
+Test=batch3 | Method=latent_diversity | Repeat=07/20
+Test=batch3 | Method=latent_hybrid    | Repeat=07/20
+Test=batch3 | Method=random           | Repeat=08/20
+Test=batch3 | Method=uncertainty      | Repeat=08/20
+Test=batch3 | Method=latent_diversity | Repeat=08/20
+Test=batch3 | Method=latent_hybrid    | Repeat=08/20
+Test=batch3 | Method=random           | Repeat=09/20
+Test=batch3 | Method=uncertainty      | Repeat=09/20
+Test=batch3 | Method=latent_diversity | Repeat=09/20
+Test=batch3 | Method=latent_hybrid    | Repeat=09/20
+Test=batch3 | Method=random           | Repeat=10/20
+Test=batch3 | Method=uncertainty      | Repeat=10/20
+Test=batch3 | Method=latent_diversity | Repeat=10/20
+Test=batch3 | Method=latent_hybrid    | Repeat=10/20
+Test=batch3 | Method=random           | Repeat=11/20
+Test=batch3 | Method=uncertainty      | Repeat=11/20
+Test=batch3 | Method=latent_diversity | Repeat=11/20
+Test=batch3 | Method=latent_hybrid    | Repeat=11/20
+Test=batch3 | Method=random           | Repeat=12/20
+Test=batch3 | Method=uncertainty      | Repeat=12/20
+Test=batch3 | Method=latent_diversity | Repeat=12/20
+Test=batch3 | Method=latent_hybrid    | Repeat=12/20
+Test=batch3 | Method=random           | Repeat=13/20
+Test=batch3 | Method=uncertainty      | Repeat=13/20
+Test=batch3 | Method=latent_diversity | Repeat=13/20
+Test=batch3 | Method=latent_hybrid    | Repeat=13/20
+Test=batch3 | Method=random           | Repeat=14/20
+Test=batch3 | Method=uncertainty      | Repeat=14/20
+Test=batch3 | Method=latent_diversity | Repeat=14/20
+Test=batch3 | Method=latent_hybrid    | Repeat=14/20
+Test=batch3 | Method=random           | Repeat=15/20
+Test=batch3 | Method=uncertainty      | Repeat=15/20
+Test=batch3 | Method=latent_diversity | Repeat=15/20
+Test=batch3 | Method=latent_hybrid    | Repeat=15/20
+Test=batch3 | Method=random           | Repeat=16/20
+Test=batch3 | Method=uncertainty      | Repeat=16/20
+Test=batch3 | Method=latent_diversity | Repeat=16/20
+Test=batch3 | Method=latent_hybrid    | Repeat=16/20
+Test=batch3 | Method=random           | Repeat=17/20
+Test=batch3 | Method=uncertainty      | Repeat=17/20
+Test=batch3 | Method=latent_diversity | Repeat=17/20
+Test=batch3 | Method=latent_hybrid    | Repeat=17/20
+Test=batch3 | Method=random           | Repeat=18/20
+Test=batch3 | Method=uncertainty      | Repeat=18/20
+Test=batch3 | Method=latent_diversity | Repeat=18/20
+Test=batch3 | Method=latent_hybrid    | Repeat=18/20
+Test=batch3 | Method=random           | Repeat=19/20
+Test=batch3 | Method=uncertainty      | Repeat=19/20
+Test=batch3 | Method=latent_diversity | Repeat=19/20
+Test=batch3 | Method=latent_hybrid    | Repeat=19/20
+Test=batch3 | Method=random           | Repeat=20/20
+Test=batch3 | Method=uncertainty      | Repeat=20/20
+Test=batch3 | Method=latent_diversity | Repeat=20/20
+Test=batch3 | Method=latent_hybrid    | Repeat=20/20
+
+================================================================================================
+DEEP ACTIVE LEARNING COMPLETE
+================================================================================================
+Metrics: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_active_learning/tables/deep_active_learning_metrics.csv
+Summary: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_active_learning/tables/deep_active_learning_summary.csv
+Predictions: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_active_learning/predictions/deep_active_learning_predictions.csv
+Selections: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_active_learning/selections/selected_cells.csv
+Configuration: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_active_learning/logs/deep_active_learning_configuration.json
+
+Summary preview:
+test_batch           method  nominal_budget  selected_fraction  n_selected   mae_mean    mae_std  rmse_mean   rmse_std    r2_mean    r2_std  mape_mean  mape_std  best_epoch_mean  validation_mae_mean
+    batch1 latent_diversity            0.10           0.096386           8 258.095642  57.646587 403.698179  81.921228  -0.080742  0.421580  24.415787  7.196286            34.60           149.385423
+    batch1 latent_diversity            0.20           0.204819          17 238.514279  60.629748 364.000209  82.144689   0.113528  0.380818  22.521688  6.346510            46.30            95.286921
+    batch1 latent_diversity            0.30           0.301205          25 225.032834  58.727505 331.342889  85.049403   0.255501  0.367374  21.861534  5.304289            34.50            77.096257
+    batch1 latent_diversity            0.40           0.397590          33 176.906951  27.074385 273.918868  44.264765   0.509285  0.160697  17.212556  3.378136            27.40            74.176462
+    batch1 latent_diversity            0.50           0.506024          42 189.624335  34.924713 272.852299  51.984226   0.508503  0.190995  18.333684  3.193277            26.20            97.775893
+    batch1 latent_diversity            0.75           0.746988          62 200.300266  47.646016 271.531423  53.104072   0.512378  0.197679  19.891467  4.765161            22.10           108.529070
+    batch1 latent_diversity            1.00           1.000000          83 212.214092  43.092937 295.774755  51.595397   0.425564  0.193942  20.435303  4.228268            20.30            91.906638
+    batch1    latent_hybrid            0.10           0.096386           8 258.095642  57.646587 403.698179  81.921228  -0.080742  0.421580  24.415787  7.196286            34.60           149.385423
+    batch1    latent_hybrid            0.20           0.204819          17 239.425300  78.930275 344.876217  94.683991   0.186600  0.435929  24.048712  9.375932            41.75           101.695654
+    batch1    latent_hybrid            0.30           0.301205          25 190.521399  32.970549 287.389803  65.625895   0.446799  0.244509  18.666004  3.121472            37.05           103.445089
+    batch1    latent_hybrid            0.40           0.397590          33 187.634967  76.400508 261.372364  78.545770   0.526621  0.302567  19.874467 10.055368            29.15           111.866864
+    batch1    latent_hybrid            0.50           0.506024          42 173.836696  37.700868 238.262727  54.828461   0.619486  0.159276  17.722449  3.480572            29.65           121.236341
+    batch1    latent_hybrid            0.75           0.746988          62 196.394586  39.015045 256.356260  45.591284   0.567996  0.156521  19.813686  3.984259            32.65            90.729089
+    batch1    latent_hybrid            1.00           1.000000          83 212.214092  43.092937 295.774755  51.595397   0.425564  0.193942  20.435303  4.228268            20.30            91.906638
+    batch1           random            0.10           0.096386           8 258.095642  57.646587 403.698179  81.921228  -0.080742  0.421580  24.415787  7.196286            34.60           149.385423
+    batch1           random            0.20           0.204819          17 226.108439  45.610765 340.633192  72.694630   0.227476  0.330429  22.577161  5.294106            43.15           102.735468
+    batch1           random            0.30           0.301205          25 215.454449  55.847009 324.393233  88.300255   0.281168  0.417721  20.918459  5.631806            34.60            93.349606
+    batch1           random            0.40           0.397590          33 194.167673  46.498076 294.470928  63.982589   0.421796  0.257503  19.188601  4.955424            27.65            77.339205
+    batch1           random            0.50           0.506024          42 218.549180  40.631122 309.549791  57.391697   0.368521  0.233187  21.176930  3.807810            29.80            88.563921
+    batch1           random            0.75           0.746988          62 196.218533  53.814403 276.775135  65.954178   0.484754  0.236818  19.131535  5.401429            30.75            95.768852
+    batch1           random            1.00           1.000000          83 212.214092  43.092937 295.774755  51.595397   0.425564  0.193942  20.435303  4.228268            20.30            91.906638
+    batch1      uncertainty            0.10           0.096386           8 258.095642  57.646587 403.698179  81.921228  -0.080742  0.421580  24.415787  7.196286            34.60           149.385423
+    batch1      uncertainty            0.20           0.204819          17 239.657806  60.778554 353.649627  76.034575   0.166792  0.328619  23.632757  6.866949            43.60           146.016415
+    batch1      uncertainty            0.30           0.301205          25 188.809336  27.886403 284.006555  53.019387   0.468204  0.184039  18.035234  2.673842            32.45           105.862054
+    batch1      uncertainty            0.40           0.397590          33 181.634826  36.211823 251.525242  52.108133   0.579795  0.167419  19.507779  4.060272            30.95           116.883900
+    batch1      uncertainty            0.50           0.506024          42 176.507523  34.418654 237.964482  40.798182   0.628526  0.116513  18.049319  3.638091            31.65           104.469609
+    batch1      uncertainty            0.75           0.746988          62 195.528707  29.616323 255.297116  39.823914   0.574441  0.128024  19.761105  3.144514            32.15           104.303819
+    batch1      uncertainty            1.00           1.000000          83 212.214092  43.092937 295.774755  51.595397   0.425564  0.193942  20.435303  4.228268            20.30            91.906638
+    batch2 latent_diversity            0.10           0.098765           8 422.947126 168.585815 532.828522 300.721828 -63.178341 77.868061  94.354021 34.877482            26.60           162.552708
+    batch2 latent_diversity            0.20           0.197531          16 240.045322  91.333947 259.889093  88.655323 -12.017102 10.632058  53.506072 20.144164            35.40           194.747005

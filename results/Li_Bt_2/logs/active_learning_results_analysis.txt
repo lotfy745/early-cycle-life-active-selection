@@ -1,0 +1,55 @@
+========================================================================================
+ACTIVE-LEARNING RESULTS ANALYSIS
+========================================================================================
+Metric rows: 1680
+Summary rows: 84
+Prediction rows: 69440
+
+Publication tables:
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_active_learning_performance_by_budget.csv
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_best_method_by_batch_and_budget.csv
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_best_method_by_budget.tex
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_full_data_performance.csv
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_full_data_performance.tex
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_improvement_over_random.csv
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_macro_average_across_batches.csv
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_paired_wilcoxon_vs_random.csv
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/publication/table_uncertainty_error_correlation.csv
+
+Publication figures:
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_full_data_observed_vs_predicted.pdf
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_full_data_observed_vs_predicted.png
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_full_data_observed_vs_predicted.svg
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_hybrid_mae_improvement_heatmap.pdf
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_hybrid_mae_improvement_heatmap.png
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_hybrid_mae_improvement_heatmap.svg
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_macro_average_mae_learning_curve.pdf
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_macro_average_mae_learning_curve.png
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_macro_average_mae_learning_curve.svg
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_mae_learning_curves_by_batch.pdf
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_mae_learning_curves_by_batch.png
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_mae_learning_curves_by_batch.svg
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_r2_learning_curves_by_batch.pdf
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_r2_learning_curves_by_batch.png
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_r2_learning_curves_by_batch.svg
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_rmse_learning_curves_by_batch.pdf
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_rmse_learning_curves_by_batch.png
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_rmse_learning_curves_by_batch.svg
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_uncertainty_vs_absolute_error.pdf
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_uncertainty_vs_absolute_error.png
+  /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/figures/publication/figure_uncertainty_vs_absolute_error.svg
+
+Significant paired comparisons after Holm correction:
+test_batch  nominal_budget      method  mean_mae_gain   p_holm
+    batch1            0.40      hybrid      26.318013 0.047318
+    batch1            0.50 uncertainty      20.755319 0.009348
+    batch1            0.50      hybrid      19.650693 0.003939
+    batch3            0.20 uncertainty      59.165482 0.000120
+    batch3            0.20      hybrid      33.313995 0.034464
+    batch3            0.30 uncertainty      50.952080 0.000120
+    batch3            0.40 uncertainty      34.103953 0.002460
+    batch3            0.50 uncertainty      33.118348 0.000291
+    batch3            0.50      hybrid      19.134972 0.047318
+    batch3            0.75 uncertainty      11.204973 0.047318
+
+Analysis complete.

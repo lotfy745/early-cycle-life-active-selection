@@ -1,0 +1,24 @@
+========================================================================================
+BUILDING 1D-CNN CURVE DATASET
+========================================================================================
+Loaded  46 cells from batch1.pkl
+Loaded  48 cells from batch2.pkl
+Loaded  46 cells from batch3.pkl
+
+========================================================================================
+DATASET BUILD COMPLETE
+========================================================================================
+Requested cleaned cells: 124
+Included cells: 124
+Rejected cells: 0
+X shape: (124, 9, 1000)
+y shape: (124,)
+Batch counts:
+batch1    41
+batch2    43
+batch3    40
+
+Dataset: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/data/processed/stanford_mit_1dcnn_curves.npz
+Manifest: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/data/processed/stanford_mit_1dcnn_manifest.csv
+Rejected cells: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/data/processed/stanford_mit_1dcnn_rejected_cells.csv
+Configuration: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/data/processed/stanford_mit_1dcnn_configuration.json

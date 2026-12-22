@@ -1,0 +1,12 @@
+========================================================================================
+FEATURE-MODEL COMPARISON
+========================================================================================
+test_batch  extra_trees_mae    mlp_mae  mlp_mae_change_percent best_model_mae
+    batch1       186.961707 429.625337             -129.793225    Extra Trees
+    batch2       325.486301 266.181449               18.220383            MLP
+    batch3       228.954842 317.359212              -38.612143    Extra Trees
+
+Outputs created:
+/mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/tables/publication/table_extra_trees_vs_mlp.csv
+/mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/tables/publication/table_extra_trees_vs_mlp.tex
+/mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/figures/publication/figure_extra_trees_vs_mlp_mae.pdf

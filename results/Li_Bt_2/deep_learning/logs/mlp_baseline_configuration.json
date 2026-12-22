@@ -1,0 +1,27 @@
+{
+  "input_file": "/mnt/e/Li_Ion_Battary_3/active_cell_battery_project/data/processed/stanford_active_learning_features.csv",
+  "device": "cuda",
+  "n_cells": 124,
+  "n_features": 148,
+  "n_repeats": 20,
+  "test_batches": [
+    "batch1",
+    "batch2",
+    "batch3"
+  ],
+  "validation_fraction": 0.2,
+  "max_epochs": 1500,
+  "patience": 100,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "hidden_dimensions": [
+    128,
+    64
+  ],
+  "dropout_rate": 0.2,
+  "loss": "HuberLoss",
+  "optimizer": "AdamW",
+  "target_scaling": "StandardScaler",
+  "feature_scaling": "RobustScaler(10th, 90th percentiles)",
+  "random_seed": 2026
+}

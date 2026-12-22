@@ -1,0 +1,9 @@
+# Versions used for the paper (Table 2 of the manuscript)
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+h5py==3.16.0
+scikit-learn==1.9.0
+matplotlib==3.11.0
+# PyTorch 2.12.0 with CUDA 13.0 was used for the 1D-CNN; install the build that matches your GPU from https://pytorch.org
+torch==2.12.0

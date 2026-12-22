@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Comparison between the best feature-based and best CNN latent-space active-selection strategies at approximately matched labeling budgets. MAE values are reported as mean $\pm$ standard deviation over 20 repeats.}
+\label{tab:feature_vs_deep_active}
+\begin{tabular}{llcccc}
+\toprule
+Held-out batch & Budget & Feature-based & Deep latent & Deep gain & $p_{\mathrm{Holm}}$ \\
+\midrule
+Batch 1 & 20\% & uncertainty (194.04 $\pm$ 12.85) & random (226.11 $\pm$ 45.61) & -16.53\% & 0.1225 \\
+Batch 1 & 30\% & uncertainty (187.59 $\pm$ 9.65) & uncertainty (188.81 $\pm$ 27.89) & -0.65\% & 0.8182 \\
+Batch 1 & 40\% & hybrid (184.20 $\pm$ 5.49) & latent_diversity (176.91 $\pm$ 27.07) & 3.96\% & 0.5680 \\
+Batch 1 & 50\% & uncertainty (181.13 $\pm$ 3.99) & latent_hybrid (173.84 $\pm$ 37.70) & 4.03\% & 0.8182 \\
+Batch 1 & 75\% & uncertainty (183.53 $\pm$ 4.90) & uncertainty (195.53 $\pm$ 29.62) & -6.54\% & 0.2399 \\
+Batch 2 & 20\% & random (404.31 $\pm$ 63.68) & latent_diversity (240.05 $\pm$ 91.33) & 40.63\% & 0.0003 \\
+Batch 2 & 30\% & random (375.97 $\pm$ 62.26) & latent_hybrid (235.60 $\pm$ 46.16) & 37.33\% & $<0.0001$ \\
+Batch 2 & 40\% & random (366.00 $\pm$ 50.78) & uncertainty (227.84 $\pm$ 41.53) & 37.75\% & $<0.0001$ \\
+Batch 2 & 50\% & random (355.18 $\pm$ 41.51) & latent_diversity (222.42 $\pm$ 33.30) & 37.38\% & $<0.0001$ \\
+Batch 2 & 75\% & diversity (335.68 $\pm$ 13.30) & latent_diversity (203.61 $\pm$ 23.76) & 39.34\% & $<0.0001$ \\
+Batch 3 & 20\% & uncertainty (214.48 $\pm$ 29.12) & latent_hybrid (306.83 $\pm$ 74.04) & -43.06\% & 0.0017 \\
+Batch 3 & 30\% & uncertainty (206.88 $\pm$ 17.89) & random (244.98 $\pm$ 57.75) & -18.41\% & 0.1865 \\
+Batch 3 & 40\% & uncertainty (215.65 $\pm$ 13.16) & latent_diversity (236.68 $\pm$ 48.82) & -9.75\% & 0.4559 \\
+Batch 3 & 50\% & uncertainty (216.10 $\pm$ 7.03) & random (205.50 $\pm$ 48.66) & 4.91\% & 0.2422 \\
+Batch 3 & 75\% & uncertainty (223.10 $\pm$ 6.69) & random (194.12 $\pm$ 29.70) & 12.99\% & 0.0284 \\
+\bottomrule
+\end{tabular}
+\end{table}

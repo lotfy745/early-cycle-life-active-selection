@@ -1,0 +1,279 @@
+==========================================================================================
+ACTIVE CELL-SELECTION BASELINE
+==========================================================================================
+Cells: 124
+Features used: 148
+Repeats: 20
+Methods: ['random', 'uncertainty', 'diversity', 'hybrid']
+Test batches: ['batch1', 'batch2', 'batch3']
+Test=batch1 | Method=random      | Repeat=01/20
+Test=batch1 | Method=random      | Repeat=02/20
+Test=batch1 | Method=random      | Repeat=03/20
+Test=batch1 | Method=random      | Repeat=04/20
+Test=batch1 | Method=random      | Repeat=05/20
+Test=batch1 | Method=random      | Repeat=06/20
+Test=batch1 | Method=random      | Repeat=07/20
+Test=batch1 | Method=random      | Repeat=08/20
+Test=batch1 | Method=random      | Repeat=09/20
+Test=batch1 | Method=random      | Repeat=10/20
+Test=batch1 | Method=random      | Repeat=11/20
+Test=batch1 | Method=random      | Repeat=12/20
+Test=batch1 | Method=random      | Repeat=13/20
+Test=batch1 | Method=random      | Repeat=14/20
+Test=batch1 | Method=random      | Repeat=15/20
+Test=batch1 | Method=random      | Repeat=16/20
+Test=batch1 | Method=random      | Repeat=17/20
+Test=batch1 | Method=random      | Repeat=18/20
+Test=batch1 | Method=random      | Repeat=19/20
+Test=batch1 | Method=random      | Repeat=20/20
+Test=batch1 | Method=uncertainty | Repeat=01/20
+Test=batch1 | Method=uncertainty | Repeat=02/20
+Test=batch1 | Method=uncertainty | Repeat=03/20
+Test=batch1 | Method=uncertainty | Repeat=04/20
+Test=batch1 | Method=uncertainty | Repeat=05/20
+Test=batch1 | Method=uncertainty | Repeat=06/20
+Test=batch1 | Method=uncertainty | Repeat=07/20
+Test=batch1 | Method=uncertainty | Repeat=08/20
+Test=batch1 | Method=uncertainty | Repeat=09/20
+Test=batch1 | Method=uncertainty | Repeat=10/20
+Test=batch1 | Method=uncertainty | Repeat=11/20
+Test=batch1 | Method=uncertainty | Repeat=12/20
+Test=batch1 | Method=uncertainty | Repeat=13/20
+Test=batch1 | Method=uncertainty | Repeat=14/20
+Test=batch1 | Method=uncertainty | Repeat=15/20
+Test=batch1 | Method=uncertainty | Repeat=16/20
+Test=batch1 | Method=uncertainty | Repeat=17/20
+Test=batch1 | Method=uncertainty | Repeat=18/20
+Test=batch1 | Method=uncertainty | Repeat=19/20
+Test=batch1 | Method=uncertainty | Repeat=20/20
+Test=batch1 | Method=diversity   | Repeat=01/20
+Test=batch1 | Method=diversity   | Repeat=02/20
+Test=batch1 | Method=diversity   | Repeat=03/20
+Test=batch1 | Method=diversity   | Repeat=04/20
+Test=batch1 | Method=diversity   | Repeat=05/20
+Test=batch1 | Method=diversity   | Repeat=06/20
+Test=batch1 | Method=diversity   | Repeat=07/20
+Test=batch1 | Method=diversity   | Repeat=08/20
+Test=batch1 | Method=diversity   | Repeat=09/20
+Test=batch1 | Method=diversity   | Repeat=10/20
+Test=batch1 | Method=diversity   | Repeat=11/20
+Test=batch1 | Method=diversity   | Repeat=12/20
+Test=batch1 | Method=diversity   | Repeat=13/20
+Test=batch1 | Method=diversity   | Repeat=14/20
+Test=batch1 | Method=diversity   | Repeat=15/20
+Test=batch1 | Method=diversity   | Repeat=16/20
+Test=batch1 | Method=diversity   | Repeat=17/20
+Test=batch1 | Method=diversity   | Repeat=18/20
+Test=batch1 | Method=diversity   | Repeat=19/20
+Test=batch1 | Method=diversity   | Repeat=20/20
+Test=batch1 | Method=hybrid      | Repeat=01/20
+Test=batch1 | Method=hybrid      | Repeat=02/20
+Test=batch1 | Method=hybrid      | Repeat=03/20
+Test=batch1 | Method=hybrid      | Repeat=04/20
+Test=batch1 | Method=hybrid      | Repeat=05/20
+Test=batch1 | Method=hybrid      | Repeat=06/20
+Test=batch1 | Method=hybrid      | Repeat=07/20
+Test=batch1 | Method=hybrid      | Repeat=08/20
+Test=batch1 | Method=hybrid      | Repeat=09/20
+Test=batch1 | Method=hybrid      | Repeat=10/20
+Test=batch1 | Method=hybrid      | Repeat=11/20
+Test=batch1 | Method=hybrid      | Repeat=12/20
+Test=batch1 | Method=hybrid      | Repeat=13/20
+Test=batch1 | Method=hybrid      | Repeat=14/20
+Test=batch1 | Method=hybrid      | Repeat=15/20
+Test=batch1 | Method=hybrid      | Repeat=16/20
+Test=batch1 | Method=hybrid      | Repeat=17/20
+Test=batch1 | Method=hybrid      | Repeat=18/20
+Test=batch1 | Method=hybrid      | Repeat=19/20
+Test=batch1 | Method=hybrid      | Repeat=20/20
+Test=batch2 | Method=random      | Repeat=01/20
+Test=batch2 | Method=random      | Repeat=02/20
+Test=batch2 | Method=random      | Repeat=03/20
+Test=batch2 | Method=random      | Repeat=04/20
+Test=batch2 | Method=random      | Repeat=05/20
+Test=batch2 | Method=random      | Repeat=06/20
+Test=batch2 | Method=random      | Repeat=07/20
+Test=batch2 | Method=random      | Repeat=08/20
+Test=batch2 | Method=random      | Repeat=09/20
+Test=batch2 | Method=random      | Repeat=10/20
+Test=batch2 | Method=random      | Repeat=11/20
+Test=batch2 | Method=random      | Repeat=12/20
+Test=batch2 | Method=random      | Repeat=13/20
+Test=batch2 | Method=random      | Repeat=14/20
+Test=batch2 | Method=random      | Repeat=15/20
+Test=batch2 | Method=random      | Repeat=16/20
+Test=batch2 | Method=random      | Repeat=17/20
+Test=batch2 | Method=random      | Repeat=18/20
+Test=batch2 | Method=random      | Repeat=19/20
+Test=batch2 | Method=random      | Repeat=20/20
+Test=batch2 | Method=uncertainty | Repeat=01/20
+Test=batch2 | Method=uncertainty | Repeat=02/20
+Test=batch2 | Method=uncertainty | Repeat=03/20
+Test=batch2 | Method=uncertainty | Repeat=04/20
+Test=batch2 | Method=uncertainty | Repeat=05/20
+Test=batch2 | Method=uncertainty | Repeat=06/20
+Test=batch2 | Method=uncertainty | Repeat=07/20
+Test=batch2 | Method=uncertainty | Repeat=08/20
+Test=batch2 | Method=uncertainty | Repeat=09/20
+Test=batch2 | Method=uncertainty | Repeat=10/20
+Test=batch2 | Method=uncertainty | Repeat=11/20
+Test=batch2 | Method=uncertainty | Repeat=12/20
+Test=batch2 | Method=uncertainty | Repeat=13/20
+Test=batch2 | Method=uncertainty | Repeat=14/20
+Test=batch2 | Method=uncertainty | Repeat=15/20
+Test=batch2 | Method=uncertainty | Repeat=16/20
+Test=batch2 | Method=uncertainty | Repeat=17/20
+Test=batch2 | Method=uncertainty | Repeat=18/20
+Test=batch2 | Method=uncertainty | Repeat=19/20
+Test=batch2 | Method=uncertainty | Repeat=20/20
+Test=batch2 | Method=diversity   | Repeat=01/20
+Test=batch2 | Method=diversity   | Repeat=02/20
+Test=batch2 | Method=diversity   | Repeat=03/20
+Test=batch2 | Method=diversity   | Repeat=04/20
+Test=batch2 | Method=diversity   | Repeat=05/20
+Test=batch2 | Method=diversity   | Repeat=06/20
+Test=batch2 | Method=diversity   | Repeat=07/20
+Test=batch2 | Method=diversity   | Repeat=08/20
+Test=batch2 | Method=diversity   | Repeat=09/20
+Test=batch2 | Method=diversity   | Repeat=10/20
+Test=batch2 | Method=diversity   | Repeat=11/20
+Test=batch2 | Method=diversity   | Repeat=12/20
+Test=batch2 | Method=diversity   | Repeat=13/20
+Test=batch2 | Method=diversity   | Repeat=14/20
+Test=batch2 | Method=diversity   | Repeat=15/20
+Test=batch2 | Method=diversity   | Repeat=16/20
+Test=batch2 | Method=diversity   | Repeat=17/20
+Test=batch2 | Method=diversity   | Repeat=18/20
+Test=batch2 | Method=diversity   | Repeat=19/20
+Test=batch2 | Method=diversity   | Repeat=20/20
+Test=batch2 | Method=hybrid      | Repeat=01/20
+Test=batch2 | Method=hybrid      | Repeat=02/20
+Test=batch2 | Method=hybrid      | Repeat=03/20
+Test=batch2 | Method=hybrid      | Repeat=04/20
+Test=batch2 | Method=hybrid      | Repeat=05/20
+Test=batch2 | Method=hybrid      | Repeat=06/20
+Test=batch2 | Method=hybrid      | Repeat=07/20
+Test=batch2 | Method=hybrid      | Repeat=08/20
+Test=batch2 | Method=hybrid      | Repeat=09/20
+Test=batch2 | Method=hybrid      | Repeat=10/20
+Test=batch2 | Method=hybrid      | Repeat=11/20
+Test=batch2 | Method=hybrid      | Repeat=12/20
+Test=batch2 | Method=hybrid      | Repeat=13/20
+Test=batch2 | Method=hybrid      | Repeat=14/20
+Test=batch2 | Method=hybrid      | Repeat=15/20
+Test=batch2 | Method=hybrid      | Repeat=16/20
+Test=batch2 | Method=hybrid      | Repeat=17/20
+Test=batch2 | Method=hybrid      | Repeat=18/20
+Test=batch2 | Method=hybrid      | Repeat=19/20
+Test=batch2 | Method=hybrid      | Repeat=20/20
+Test=batch3 | Method=random      | Repeat=01/20
+Test=batch3 | Method=random      | Repeat=02/20
+Test=batch3 | Method=random      | Repeat=03/20
+Test=batch3 | Method=random      | Repeat=04/20
+Test=batch3 | Method=random      | Repeat=05/20
+Test=batch3 | Method=random      | Repeat=06/20
+Test=batch3 | Method=random      | Repeat=07/20
+Test=batch3 | Method=random      | Repeat=08/20
+Test=batch3 | Method=random      | Repeat=09/20
+Test=batch3 | Method=random      | Repeat=10/20
+Test=batch3 | Method=random      | Repeat=11/20
+Test=batch3 | Method=random      | Repeat=12/20
+Test=batch3 | Method=random      | Repeat=13/20
+Test=batch3 | Method=random      | Repeat=14/20
+Test=batch3 | Method=random      | Repeat=15/20
+Test=batch3 | Method=random      | Repeat=16/20
+Test=batch3 | Method=random      | Repeat=17/20
+Test=batch3 | Method=random      | Repeat=18/20
+Test=batch3 | Method=random      | Repeat=19/20
+Test=batch3 | Method=random      | Repeat=20/20
+Test=batch3 | Method=uncertainty | Repeat=01/20
+Test=batch3 | Method=uncertainty | Repeat=02/20
+Test=batch3 | Method=uncertainty | Repeat=03/20
+Test=batch3 | Method=uncertainty | Repeat=04/20
+Test=batch3 | Method=uncertainty | Repeat=05/20
+Test=batch3 | Method=uncertainty | Repeat=06/20
+Test=batch3 | Method=uncertainty | Repeat=07/20
+Test=batch3 | Method=uncertainty | Repeat=08/20
+Test=batch3 | Method=uncertainty | Repeat=09/20
+Test=batch3 | Method=uncertainty | Repeat=10/20
+Test=batch3 | Method=uncertainty | Repeat=11/20
+Test=batch3 | Method=uncertainty | Repeat=12/20
+Test=batch3 | Method=uncertainty | Repeat=13/20
+Test=batch3 | Method=uncertainty | Repeat=14/20
+Test=batch3 | Method=uncertainty | Repeat=15/20
+Test=batch3 | Method=uncertainty | Repeat=16/20
+Test=batch3 | Method=uncertainty | Repeat=17/20
+Test=batch3 | Method=uncertainty | Repeat=18/20
+Test=batch3 | Method=uncertainty | Repeat=19/20
+Test=batch3 | Method=uncertainty | Repeat=20/20
+Test=batch3 | Method=diversity   | Repeat=01/20
+Test=batch3 | Method=diversity   | Repeat=02/20
+Test=batch3 | Method=diversity   | Repeat=03/20
+Test=batch3 | Method=diversity   | Repeat=04/20
+Test=batch3 | Method=diversity   | Repeat=05/20
+Test=batch3 | Method=diversity   | Repeat=06/20
+Test=batch3 | Method=diversity   | Repeat=07/20
+Test=batch3 | Method=diversity   | Repeat=08/20
+Test=batch3 | Method=diversity   | Repeat=09/20
+Test=batch3 | Method=diversity   | Repeat=10/20
+Test=batch3 | Method=diversity   | Repeat=11/20
+Test=batch3 | Method=diversity   | Repeat=12/20
+Test=batch3 | Method=diversity   | Repeat=13/20
+Test=batch3 | Method=diversity   | Repeat=14/20
+Test=batch3 | Method=diversity   | Repeat=15/20
+Test=batch3 | Method=diversity   | Repeat=16/20
+Test=batch3 | Method=diversity   | Repeat=17/20
+Test=batch3 | Method=diversity   | Repeat=18/20
+Test=batch3 | Method=diversity   | Repeat=19/20
+Test=batch3 | Method=diversity   | Repeat=20/20
+Test=batch3 | Method=hybrid      | Repeat=01/20
+Test=batch3 | Method=hybrid      | Repeat=02/20
+Test=batch3 | Method=hybrid      | Repeat=03/20
+Test=batch3 | Method=hybrid      | Repeat=04/20
+Test=batch3 | Method=hybrid      | Repeat=05/20
+Test=batch3 | Method=hybrid      | Repeat=06/20
+Test=batch3 | Method=hybrid      | Repeat=07/20
+Test=batch3 | Method=hybrid      | Repeat=08/20
+Test=batch3 | Method=hybrid      | Repeat=09/20
+Test=batch3 | Method=hybrid      | Repeat=10/20
+Test=batch3 | Method=hybrid      | Repeat=11/20
+Test=batch3 | Method=hybrid      | Repeat=12/20
+Test=batch3 | Method=hybrid      | Repeat=13/20
+Test=batch3 | Method=hybrid      | Repeat=14/20
+Test=batch3 | Method=hybrid      | Repeat=15/20
+Test=batch3 | Method=hybrid      | Repeat=16/20
+Test=batch3 | Method=hybrid      | Repeat=17/20
+Test=batch3 | Method=hybrid      | Repeat=18/20
+Test=batch3 | Method=hybrid      | Repeat=19/20
+Test=batch3 | Method=hybrid      | Repeat=20/20
+
+==========================================================================================
+EXPERIMENT COMPLETE
+==========================================================================================
+Metrics: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/active_learning_baseline_metrics.csv
+Summary: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/tables/active_learning_baseline_summary.csv
+Predictions: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/predictions/active_learning_baseline_predictions.csv
+Configuration: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/logs/active_learning_baseline_configuration.json
+
+Summary preview:
+test_batch    method  selected_fraction  n_selected   mae_mean   mae_std  rmse_mean  rmse_std   r2_mean   r2_std  mape_mean  mape_std
+    batch1 diversity           0.108434           9 257.711092 37.179644 430.679246 51.243928 -0.199644 0.281453  22.634648  5.225047
+    batch1 diversity           0.204819          17 228.002670 38.882407 400.655974 55.210571 -0.042918 0.289613  19.074367  3.260027
+    batch1 diversity           0.301205          25 199.162048 17.078207 359.039620 26.882780  0.172946 0.131725  16.547373  1.355213
+    batch1 diversity           0.409639          34 188.774301  8.058389 336.546960 23.325316  0.273875 0.098839  16.053924  0.748740
+    batch1 diversity           0.506024          42 189.479811  8.033078 342.007578 22.330950  0.250504 0.095714  15.781713  0.371137
+    batch1 diversity           0.759036          63 184.442910  3.351405 324.977073  7.310933  0.325695 0.030034  15.844002  0.352735
+    batch1 diversity           1.000000          83 186.961707  4.410876 333.301017  7.212254  0.290735 0.030534  15.912244  0.412338
+    batch1    hybrid           0.108434           9 257.711092 37.179644 430.679246 51.243928 -0.199644 0.281453  22.634648  5.225047
+    batch1    hybrid           0.204819          17 207.221809 28.832542 355.483574 52.836483  0.176617 0.254329  18.331941  2.306613
+    batch1    hybrid           0.301205          25 188.549536  8.336993 314.715598 13.551825  0.366797 0.054535  17.426256  1.458414
+    batch1    hybrid           0.409639          34 184.196597  5.490833 312.985048  8.404403  0.374414 0.033588  16.757793  0.752449
+    batch1    hybrid           0.506024          42 182.235186  3.644568 314.809395  7.267187  0.367213 0.029289  16.218880  0.412235
+    batch1    hybrid           0.759036          63 184.675892  3.047593 327.354072  7.132972  0.315815 0.029809  15.825355  0.315646
+    batch1    hybrid           1.000000          83 186.961707  4.410876 333.301017  7.212254  0.290735 0.030534  15.912244  0.412338
+    batch1    random           0.108434           9 257.711092 37.179644 430.679246 51.243928 -0.199644 0.281453  22.634648  5.225047
+    batch1    random           0.204819          17 225.374353 36.800621 396.719984 56.269453 -0.023605 0.288442  19.025750  2.858590
+    batch1    random           0.301205          25 215.141337 33.435818 383.333117 49.135854  0.047595 0.248931  17.951770  2.652807
+    batch1    random           0.409639          34 210.514610 33.515736 374.155882 53.501911  0.089242 0.264212  17.561180  2.497741
+    batch1    random           0.506024          42 201.885880 26.306429 360.055253 44.768108  0.160516 0.216011  16.880324  1.848155
+    batch1    random           0.759036          63 191.334746 21.839047 339.210510 36.931555  0.257418 0.174132  16.262936  1.547089

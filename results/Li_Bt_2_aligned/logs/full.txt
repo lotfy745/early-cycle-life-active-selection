@@ -1,0 +1,96 @@
+
+===== full | 2026-12-08 16:23:19 =====
+==========================================================================================
+1D-CNN RAW-CURVE BASELINE
+==========================================================================================
+Cells: 124
+Input shape: (124, 9, 1000)
+Channels: 9
+Curve length: 1000
+Repeats: 20
+Device: cuda
+Held-out batches: ['batch1', 'batch2', 'batch3']
+
+------------------------------------------------------------------------------------------
+Held-out batch: batch1 | Train=83 | Test=41
+Test=batch1 | Repeat=01/20
+Test=batch1 | Repeat=02/20
+Test=batch1 | Repeat=03/20
+Test=batch1 | Repeat=04/20
+Test=batch1 | Repeat=05/20
+Test=batch1 | Repeat=06/20
+Test=batch1 | Repeat=07/20
+Test=batch1 | Repeat=08/20
+Test=batch1 | Repeat=09/20
+Test=batch1 | Repeat=10/20
+Test=batch1 | Repeat=11/20
+Test=batch1 | Repeat=12/20
+Test=batch1 | Repeat=13/20
+Test=batch1 | Repeat=14/20
+Test=batch1 | Repeat=15/20
+Test=batch1 | Repeat=16/20
+Test=batch1 | Repeat=17/20
+Test=batch1 | Repeat=18/20
+Test=batch1 | Repeat=19/20
+Test=batch1 | Repeat=20/20
+
+------------------------------------------------------------------------------------------
+Held-out batch: batch2 | Train=81 | Test=43
+Test=batch2 | Repeat=01/20
+Test=batch2 | Repeat=02/20
+Test=batch2 | Repeat=03/20
+Test=batch2 | Repeat=04/20
+Test=batch2 | Repeat=05/20
+Test=batch2 | Repeat=06/20
+Test=batch2 | Repeat=07/20
+Test=batch2 | Repeat=08/20
+Test=batch2 | Repeat=09/20
+Test=batch2 | Repeat=10/20
+Test=batch2 | Repeat=11/20
+Test=batch2 | Repeat=12/20
+Test=batch2 | Repeat=13/20
+Test=batch2 | Repeat=14/20
+Test=batch2 | Repeat=15/20
+Test=batch2 | Repeat=16/20
+Test=batch2 | Repeat=17/20
+Test=batch2 | Repeat=18/20
+Test=batch2 | Repeat=19/20
+Test=batch2 | Repeat=20/20
+
+------------------------------------------------------------------------------------------
+Held-out batch: batch3 | Train=84 | Test=40
+Test=batch3 | Repeat=01/20
+Test=batch3 | Repeat=02/20
+Test=batch3 | Repeat=03/20
+Test=batch3 | Repeat=04/20
+Test=batch3 | Repeat=05/20
+Test=batch3 | Repeat=06/20
+Test=batch3 | Repeat=07/20
+Test=batch3 | Repeat=08/20
+Test=batch3 | Repeat=09/20
+Test=batch3 | Repeat=10/20
+Test=batch3 | Repeat=11/20
+Test=batch3 | Repeat=12/20
+Test=batch3 | Repeat=13/20
+Test=batch3 | Repeat=14/20
+Test=batch3 | Repeat=15/20
+Test=batch3 | Repeat=16/20
+Test=batch3 | Repeat=17/20
+Test=batch3 | Repeat=18/20
+Test=batch3 | Repeat=19/20
+Test=batch3 | Repeat=20/20
+
+==========================================================================================
+1D-CNN BASELINE COMPLETE
+==========================================================================================
+Metrics: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_learning/cnn_1d/tables/cnn1d_baseline_metrics.csv
+Summary: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_learning/cnn_1d/tables/cnn1d_baseline_summary.csv
+Predictions: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_learning/cnn_1d/predictions/cnn1d_baseline_predictions.csv
+Configuration: /mnt/e/AI_Li_ion_battery_2/active_cell_battery_project/results/Li_Bt_2_aligned/deep_learning/cnn_1d/logs/cnn1d_baseline_configuration.json
+
+Summary:
+test_batch  n_train  n_test  best_epoch_mean  best_epoch_std  validation_mae_mean  validation_mae_std   mae_mean   mae_std  rmse_mean  rmse_std    r2_mean   r2_std  mape_mean  mape_std
+    batch1       83      41            60.35       56.198216            91.829717           34.785768 227.372023 42.695303 299.413221 48.781921   0.413456 0.180909  22.377693  4.557878
+    batch2       81      43            59.15       46.704305           105.728893           32.222969 227.704603 30.693227 252.453736 32.557323 -10.234974 2.924161  50.530539  4.824015
+    batch3       84      40            77.10       51.249544            81.539018           16.439219 199.095441 42.551116 267.250550 48.168647   0.207051 0.281606  17.996771  4.032496
+===== full finished in 8.1 min =====

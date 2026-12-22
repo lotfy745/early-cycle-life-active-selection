@@ -1,0 +1,36 @@
+INTEGRATED FEATURE VS DEEP ACTIVE-LEARNING COMPARISON
+========================================================================
+
+Batch 1
+------------------------------------------------------------------------
+Budget 20% | feature=uncertainty (194.04) | deep=random (226.11) | deep gain=-16.53%
+Budget 30% | feature=uncertainty (187.59) | deep=uncertainty (188.81) | deep gain=-0.65%
+Budget 40% | feature=hybrid (184.20) | deep=latent_diversity (176.91) | deep gain=3.96%
+Budget 50% | feature=uncertainty (181.13) | deep=latent_hybrid (173.84) | deep gain=4.03%
+Budget 75% | feature=uncertainty (183.53) | deep=uncertainty (195.53) | deep gain=-6.54%
+
+Batch 2
+------------------------------------------------------------------------
+Budget 20% | feature=random (404.31) | deep=latent_diversity (240.05) | deep gain=40.63%
+Budget 30% | feature=random (375.97) | deep=latent_hybrid (235.60) | deep gain=37.33%
+Budget 40% | feature=random (366.00) | deep=uncertainty (227.84) | deep gain=37.75%
+Budget 50% | feature=random (355.18) | deep=latent_diversity (222.42) | deep gain=37.38%
+Budget 75% | feature=diversity (335.68) | deep=latent_diversity (203.61) | deep gain=39.34%
+
+Batch 3
+------------------------------------------------------------------------
+Budget 20% | feature=uncertainty (214.48) | deep=latent_hybrid (306.83) | deep gain=-43.06%
+Budget 30% | feature=uncertainty (206.88) | deep=random (244.98) | deep gain=-18.41%
+Budget 40% | feature=uncertainty (215.65) | deep=latent_diversity (236.68) | deep gain=-9.75%
+Budget 50% | feature=uncertainty (216.10) | deep=random (205.50) | deep gain=4.91%
+Budget 75% | feature=uncertainty (223.10) | deep=random (194.12) | deep gain=12.99%
+
+Globally Holm-significant framework differences
+------------------------------------------------------------------------
+Batch 2 | budget=20% | direction=deep_better | gain=40.63% | p_Holm=0.000294
+Batch 2 | budget=30% | direction=deep_better | gain=37.33% | p_Holm=0.000029
+Batch 2 | budget=40% | direction=deep_better | gain=37.75% | p_Holm=0.000029
+Batch 2 | budget=50% | direction=deep_better | gain=37.38% | p_Holm=0.000029
+Batch 2 | budget=75% | direction=deep_better | gain=39.34% | p_Holm=0.000029
+Batch 3 | budget=20% | direction=feature_better | gain=-43.06% | p_Holm=0.001678
+Batch 3 | budget=75% | direction=deep_better | gain=12.99% | p_Holm=0.028376

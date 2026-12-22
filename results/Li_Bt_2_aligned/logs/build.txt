@@ -1,0 +1,25 @@
+
+===== build | 2026-12-08 16:19:42 =====
+batch1: 46 records loaded, 41 cells needed
+batch2: 48 records loaded, 43 cells needed
+batch3: 46 records loaded, 40 cells needed
+
+Stored keys used (number of cells):
+batch   first_usable_key  key_position_10  key_position_100
+batch1  1                 10               100                 41
+batch2  0                 9                99                  43
+batch3  0                 9                99                  40
+
+Comparison with the feature table (largest relative difference over 124 cells):
+  Qdlin_delta_var  9.63e-13
+  Tdlin_delta_var  4.05e-14
+  dQdV_delta_var   5.39e-14
+  All cells match: the CNN and the descriptors now use the same records.
+
+Cells whose input changed: {'batch1': 0, 'batch2': 43, 'batch3': 40}
+Saved: data/processed/stanford_mit_1dcnn_curves_aligned.npz (124, 9, 1000)
+===== build finished in 1.8 min =====
+
+===== build | 2026-12-08 16:23:19 =====
+Already built, nothing to do: data/processed/stanford_mit_1dcnn_curves_aligned.npz
+===== build finished in 0.0 min =====

@@ -1,0 +1,82 @@
+==========================================================================================
+MLP FEATURE-BASED DEEP-LEARNING BASELINE
+==========================================================================================
+Cells: 124
+Features used: 148
+Repeats: 20
+Device: cuda
+Held-out batches: ['batch1', 'batch2', 'batch3']
+Test=batch1 | Repeat=01/20
+Test=batch1 | Repeat=02/20
+Test=batch1 | Repeat=03/20
+Test=batch1 | Repeat=04/20
+Test=batch1 | Repeat=05/20
+Test=batch1 | Repeat=06/20
+Test=batch1 | Repeat=07/20
+Test=batch1 | Repeat=08/20
+Test=batch1 | Repeat=09/20
+Test=batch1 | Repeat=10/20
+Test=batch1 | Repeat=11/20
+Test=batch1 | Repeat=12/20
+Test=batch1 | Repeat=13/20
+Test=batch1 | Repeat=14/20
+Test=batch1 | Repeat=15/20
+Test=batch1 | Repeat=16/20
+Test=batch1 | Repeat=17/20
+Test=batch1 | Repeat=18/20
+Test=batch1 | Repeat=19/20
+Test=batch1 | Repeat=20/20
+Test=batch2 | Repeat=01/20
+Test=batch2 | Repeat=02/20
+Test=batch2 | Repeat=03/20
+Test=batch2 | Repeat=04/20
+Test=batch2 | Repeat=05/20
+Test=batch2 | Repeat=06/20
+Test=batch2 | Repeat=07/20
+Test=batch2 | Repeat=08/20
+Test=batch2 | Repeat=09/20
+Test=batch2 | Repeat=10/20
+Test=batch2 | Repeat=11/20
+Test=batch2 | Repeat=12/20
+Test=batch2 | Repeat=13/20
+Test=batch2 | Repeat=14/20
+Test=batch2 | Repeat=15/20
+Test=batch2 | Repeat=16/20
+Test=batch2 | Repeat=17/20
+Test=batch2 | Repeat=18/20
+Test=batch2 | Repeat=19/20
+Test=batch2 | Repeat=20/20
+Test=batch3 | Repeat=01/20
+Test=batch3 | Repeat=02/20
+Test=batch3 | Repeat=03/20
+Test=batch3 | Repeat=04/20
+Test=batch3 | Repeat=05/20
+Test=batch3 | Repeat=06/20
+Test=batch3 | Repeat=07/20
+Test=batch3 | Repeat=08/20
+Test=batch3 | Repeat=09/20
+Test=batch3 | Repeat=10/20
+Test=batch3 | Repeat=11/20
+Test=batch3 | Repeat=12/20
+Test=batch3 | Repeat=13/20
+Test=batch3 | Repeat=14/20
+Test=batch3 | Repeat=15/20
+Test=batch3 | Repeat=16/20
+Test=batch3 | Repeat=17/20
+Test=batch3 | Repeat=18/20
+Test=batch3 | Repeat=19/20
+Test=batch3 | Repeat=20/20
+
+==========================================================================================
+MLP BASELINE COMPLETE
+==========================================================================================
+Metrics: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/tables/mlp_baseline_metrics.csv
+Summary: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/tables/mlp_baseline_summary.csv
+Predictions: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/predictions/mlp_baseline_predictions.csv
+Configuration: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/logs/mlp_baseline_configuration.json
+
+Summary:
+test_batch  n_train  n_test  best_epoch_mean  best_epoch_std  validation_mae_mean  validation_mae_std   mae_mean   mae_std  rmse_mean  rmse_std    r2_mean   r2_std  mape_mean  mape_std
+    batch1       83      41           115.65      127.702893            96.456080           29.229317 429.625337 86.850709 555.477605 95.523673  -1.024456 0.657938  46.576894 10.332011
+    batch2       81      43           119.30      119.846876           148.324077           48.028643 266.181449 59.006098 278.529929 59.169987 -13.040267 7.384517  61.704306 13.354153
+    batch3       84      40           105.90      107.246838           119.226830           46.415124 317.359212 25.218764 421.249608 25.365442  -0.917699 0.237723  27.385291  2.332846

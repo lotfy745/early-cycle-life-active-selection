@@ -1,0 +1,28 @@
+\begin{table}
+\caption{Best active cell-selection method for each held-out batch and training-cell budget.}
+\label{tab:best_active_method}
+\begin{tabular}{lrlrrrrr}
+\toprule
+test_batch & nominal_budget & method & n_selected & mae_mean & mae_std & rmse_mean & r2_mean \\
+\midrule
+batch1 & 0.100 & uncertainty & 9 & 257.711 & 37.180 & 430.679 & -0.200 \\
+batch1 & 0.200 & uncertainty & 17 & 194.037 & 12.846 & 309.374 & 0.388 \\
+batch1 & 0.300 & uncertainty & 25 & 187.589 & 9.655 & 309.431 & 0.388 \\
+batch1 & 0.400 & hybrid & 34 & 184.197 & 5.491 & 312.985 & 0.374 \\
+batch1 & 0.500 & uncertainty & 42 & 181.131 & 3.992 & 313.794 & 0.371 \\
+batch1 & 0.750 & uncertainty & 63 & 183.530 & 4.905 & 325.058 & 0.325 \\
+batch2 & 0.100 & hybrid & 9 & 444.593 & 84.808 & 451.528 & -35.557 \\
+batch2 & 0.200 & random & 17 & 404.306 & 63.685 & 413.419 & -29.362 \\
+batch2 & 0.300 & random & 25 & 375.967 & 62.262 & 385.932 & -25.516 \\
+batch2 & 0.400 & random & 33 & 365.999 & 50.776 & 376.294 & -24.020 \\
+batch2 & 0.500 & random & 41 & 355.183 & 41.512 & 365.664 & -22.504 \\
+batch2 & 0.750 & diversity & 61 & 335.681 & 13.302 & 346.480 & -19.862 \\
+batch3 & 0.100 & diversity & 9 & 302.241 & 71.601 & 410.870 & -0.860 \\
+batch3 & 0.200 & uncertainty & 17 & 214.481 & 29.119 & 318.497 & -0.102 \\
+batch3 & 0.300 & uncertainty & 26 & 206.882 & 17.894 & 308.613 & -0.028 \\
+batch3 & 0.400 & uncertainty & 34 & 215.645 & 13.158 & 319.466 & -0.101 \\
+batch3 & 0.500 & uncertainty & 42 & 216.105 & 7.032 & 320.554 & -0.107 \\
+batch3 & 0.750 & uncertainty & 63 & 223.101 & 6.691 & 327.299 & -0.154 \\
+\bottomrule
+\end{tabular}
+\end{table}

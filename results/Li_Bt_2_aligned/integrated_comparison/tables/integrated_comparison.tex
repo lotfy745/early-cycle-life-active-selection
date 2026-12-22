@@ -1,0 +1,25 @@
+\begin{table}
+\caption{Comparison between the best feature-based and best CNN latent-space active-selection strategies at approximately matched labeling budgets. MAE values are reported as mean $\pm$ standard deviation over 20 repeats.}
+\label{tab:feature_vs_deep_active}
+\begin{tabular}{llcccc}
+\toprule
+Held-out batch & Budget & Feature-based & Deep latent & Deep gain & $p_{\mathrm{Holm}}$ \\
+\midrule
+Batch 1 & 20\% & uncertainty (194.04 $\pm$ 12.85) & latent_hybrid (226.40 $\pm$ 53.52) & -16.68\% & 0.1089 \\
+Batch 1 & 30\% & uncertainty (187.59 $\pm$ 9.65) & latent_hybrid (194.35 $\pm$ 34.87) & -3.60\% & 1.0000 \\
+Batch 1 & 40\% & hybrid (184.20 $\pm$ 5.49) & latent_diversity (183.54 $\pm$ 43.61) & 0.35\% & 1.0000 \\
+Batch 1 & 50\% & uncertainty (181.13 $\pm$ 3.99) & latent_hybrid (184.35 $\pm$ 38.31) & -1.78\% & 1.0000 \\
+Batch 1 & 75\% & uncertainty (183.53 $\pm$ 4.90) & uncertainty (206.24 $\pm$ 35.04) & -12.37\% & 0.1437 \\
+Batch 2 & 20\% & random (404.31 $\pm$ 63.68) & latent_diversity (235.00 $\pm$ 90.59) & 41.88\% & 0.0002 \\
+Batch 2 & 30\% & random (375.97 $\pm$ 62.26) & latent_diversity (218.79 $\pm$ 42.77) & 41.81\% & $<0.0001$ \\
+Batch 2 & 40\% & random (366.00 $\pm$ 50.78) & uncertainty (215.17 $\pm$ 29.88) & 41.21\% & $<0.0001$ \\
+Batch 2 & 50\% & random (355.18 $\pm$ 41.51) & uncertainty (220.15 $\pm$ 46.02) & 38.02\% & $<0.0001$ \\
+Batch 2 & 75\% & diversity (335.68 $\pm$ 13.30) & latent_hybrid (224.62 $\pm$ 29.22) & 33.09\% & $<0.0001$ \\
+Batch 3 & 20\% & uncertainty (214.48 $\pm$ 29.12) & uncertainty (316.95 $\pm$ 66.18) & -47.78\% & 0.0005 \\
+Batch 3 & 30\% & uncertainty (206.88 $\pm$ 17.89) & latent_diversity (233.07 $\pm$ 42.57) & -12.66\% & 0.1203 \\
+Batch 3 & 40\% & uncertainty (215.65 $\pm$ 13.16) & latent_hybrid (243.35 $\pm$ 48.48) & -12.85\% & 0.1999 \\
+Batch 3 & 50\% & uncertainty (216.10 $\pm$ 7.03) & latent_hybrid (203.98 $\pm$ 31.23) & 5.61\% & 0.1999 \\
+Batch 3 & 75\% & uncertainty (223.10 $\pm$ 6.69) & latent_hybrid (197.98 $\pm$ 27.37) & 11.26\% & 0.0091 \\
+\bottomrule
+\end{tabular}
+\end{table}

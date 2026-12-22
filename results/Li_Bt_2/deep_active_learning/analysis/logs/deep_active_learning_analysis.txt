@@ -1,0 +1,24 @@
+DEEP ACTIVE LEARNING RESULTS ANALYSIS
+============================================================
+
+Batch 1
+------------------------------------------------------------
+Budget 50%: Latent hybrid | MAE=173.84 | gain=20.46%
+Budget 30%: Uncertainty | MAE=188.81 | gain=12.37%
+Budget 40%: Latent diversity | MAE=176.91 | gain=8.89%
+
+Batch 2
+------------------------------------------------------------
+Budget 20%: Latent diversity | MAE=240.05 | gain=42.33%
+Budget 30%: Latent hybrid | MAE=235.60 | gain=23.08%
+Budget 50%: Latent diversity | MAE=222.42 | gain=12.61%
+
+Batch 3
+------------------------------------------------------------
+Budget 40%: Latent diversity | MAE=236.68 | gain=4.27%
+Budget 20%: Latent hybrid | MAE=306.83 | gain=3.39%
+Budget 30%: Random | MAE=244.98 | gain=0.00%
+
+Globally Holm-significant improvements
+------------------------------------------------------------
+Batch 2 | budget=20% | Latent diversity | gain=42.33% | p_Holm=0.016462

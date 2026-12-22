@@ -1,0 +1,93 @@
+==========================================================================================
+1D-CNN RAW-CURVE BASELINE
+==========================================================================================
+Cells: 124
+Input shape: (124, 9, 1000)
+Channels: 9
+Curve length: 1000
+Repeats: 20
+Device: cuda
+Held-out batches: ['batch1', 'batch2', 'batch3']
+
+------------------------------------------------------------------------------------------
+Held-out batch: batch1 | Train=83 | Test=41
+Test=batch1 | Repeat=01/20
+Test=batch1 | Repeat=02/20
+Test=batch1 | Repeat=03/20
+Test=batch1 | Repeat=04/20
+Test=batch1 | Repeat=05/20
+Test=batch1 | Repeat=06/20
+Test=batch1 | Repeat=07/20
+Test=batch1 | Repeat=08/20
+Test=batch1 | Repeat=09/20
+Test=batch1 | Repeat=10/20
+Test=batch1 | Repeat=11/20
+Test=batch1 | Repeat=12/20
+Test=batch1 | Repeat=13/20
+Test=batch1 | Repeat=14/20
+Test=batch1 | Repeat=15/20
+Test=batch1 | Repeat=16/20
+Test=batch1 | Repeat=17/20
+Test=batch1 | Repeat=18/20
+Test=batch1 | Repeat=19/20
+Test=batch1 | Repeat=20/20
+
+------------------------------------------------------------------------------------------
+Held-out batch: batch2 | Train=81 | Test=43
+Test=batch2 | Repeat=01/20
+Test=batch2 | Repeat=02/20
+Test=batch2 | Repeat=03/20
+Test=batch2 | Repeat=04/20
+Test=batch2 | Repeat=05/20
+Test=batch2 | Repeat=06/20
+Test=batch2 | Repeat=07/20
+Test=batch2 | Repeat=08/20
+Test=batch2 | Repeat=09/20
+Test=batch2 | Repeat=10/20
+Test=batch2 | Repeat=11/20
+Test=batch2 | Repeat=12/20
+Test=batch2 | Repeat=13/20
+Test=batch2 | Repeat=14/20
+Test=batch2 | Repeat=15/20
+Test=batch2 | Repeat=16/20
+Test=batch2 | Repeat=17/20
+Test=batch2 | Repeat=18/20
+Test=batch2 | Repeat=19/20
+Test=batch2 | Repeat=20/20
+
+------------------------------------------------------------------------------------------
+Held-out batch: batch3 | Train=84 | Test=40
+Test=batch3 | Repeat=01/20
+Test=batch3 | Repeat=02/20
+Test=batch3 | Repeat=03/20
+Test=batch3 | Repeat=04/20
+Test=batch3 | Repeat=05/20
+Test=batch3 | Repeat=06/20
+Test=batch3 | Repeat=07/20
+Test=batch3 | Repeat=08/20
+Test=batch3 | Repeat=09/20
+Test=batch3 | Repeat=10/20
+Test=batch3 | Repeat=11/20
+Test=batch3 | Repeat=12/20
+Test=batch3 | Repeat=13/20
+Test=batch3 | Repeat=14/20
+Test=batch3 | Repeat=15/20
+Test=batch3 | Repeat=16/20
+Test=batch3 | Repeat=17/20
+Test=batch3 | Repeat=18/20
+Test=batch3 | Repeat=19/20
+Test=batch3 | Repeat=20/20
+
+==========================================================================================
+1D-CNN BASELINE COMPLETE
+==========================================================================================
+Metrics: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/cnn_1d/tables/cnn1d_baseline_metrics.csv
+Summary: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/cnn_1d/tables/cnn1d_baseline_summary.csv
+Predictions: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/cnn_1d/predictions/cnn1d_baseline_predictions.csv
+Configuration: /mnt/e/Li_Ion_Battary_3/active_cell_battery_project/results/Li_Bt_2/deep_learning/cnn_1d/logs/cnn1d_baseline_configuration.json
+
+Summary:
+test_batch  n_train  n_test  best_epoch_mean  best_epoch_std  validation_mae_mean  validation_mae_std   mae_mean   mae_std  rmse_mean  rmse_std   r2_mean   r2_std  mape_mean  mape_std
+    batch1       83      41            52.40       43.911873            93.574226           33.974899 199.069002 37.408824 273.120131 45.881942  0.511190 0.163413  19.340392  3.986959
+    batch2       81      43            70.40       63.287481           104.046362           27.432218 201.750892 39.184173 236.343131 42.262564 -8.988091 3.635097  46.113693  7.253530
+    batch3       84      40            75.55       40.285135            69.988534           17.612089 167.863525 24.597458 230.124657 29.062829  0.421017 0.147837  15.556401  2.515789

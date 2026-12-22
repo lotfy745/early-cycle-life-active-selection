@@ -1,0 +1,37 @@
+n=124  range=148-2237  median=736.5
+
+Held-out batch 1: mean life 921, SD 395.8
+  constant = source mean            MAE 248.9  RMSE 434.4  R2 -0.204  MAPE 20.9%
+  one-feature model                 MAE 143.4  RMSE 172.7  R2 0.810  MAPE 15.8%
+    batch 1 one record earlier      MAE 140.9  RMSE 176.4  R2 0.801  MAPE 15.3%
+    batches 2,3 one record earlier  MAE 140.3  RMSE 171.8  R2 0.812  MAPE 15.4%
+  random  10% ( 8 cells): MAE 163.0 +/- 36.0
+  random  20% (17 cells): MAE 150.4 +/- 18.5
+  random  30% (25 cells): MAE 147.2 +/- 13.8
+  random  40% (33 cells): MAE 145.4 +/- 10.5
+  random  50% (42 cells): MAE 144.6 +/- 8.5
+  random  75% (62 cells): MAE 144.0 +/- 4.8
+
+Held-out batch 2: mean life 473, SD 75.9
+  constant = source mean            MAE 502.8  RMSE 508.5  R2 -43.869  MAPE 116.6%
+  one-feature model                 MAE 130.7  RMSE 141.7  R2 -2.484  MAPE 28.9%
+    batch 1 one record earlier      MAE 129.8  RMSE 140.5  R2 -2.427  MAPE 28.8%
+    batches 2,3 one record earlier  MAE 126.8  RMSE 148.9  R2 -2.847  MAPE 27.5%
+  random  10% ( 8 cells): MAE 136.1 +/- 44.4
+  random  20% (16 cells): MAE 133.8 +/- 26.0
+  random  30% (24 cells): MAE 131.1 +/- 18.7
+  random  40% (32 cells): MAE 131.5 +/- 14.6
+  random  50% (40 cells): MAE 131.4 +/- 11.0
+  random  75% (61 cells): MAE 130.8 +/- 6.2
+
+Held-out batch 3: mean life 1032, SD 304.7
+  constant = source mean            MAE 348.9  RMSE 456.6  R2 -1.245  MAPE 29.6%
+  one-feature model                 MAE 127.0  RMSE 190.8  R2 0.608  MAPE 11.9%
+    batch 1 one record earlier      MAE 126.6  RMSE 193.4  R2 0.597  MAPE 11.7%
+    batches 2,3 one record earlier  MAE 127.4  RMSE 197.2  R2 0.581  MAPE 11.7%
+  random  10% ( 8 cells): MAE 177.5 +/- 76.8
+  random  20% (17 cells): MAE 148.6 +/- 30.9
+  random  30% (25 cells): MAE 140.8 +/- 19.0
+  random  40% (34 cells): MAE 136.5 +/- 14.4
+  random  50% (42 cells): MAE 133.9 +/- 10.8
+  random  75% (63 cells): MAE 130.0 +/- 5.4

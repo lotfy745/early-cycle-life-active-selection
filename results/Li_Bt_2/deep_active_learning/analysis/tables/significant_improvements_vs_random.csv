@@ -1,0 +1,2 @@
+test_batch,batch_label,nominal_budget,method,method_label,n_pairs,random_mae_mean,method_mae_mean,mae_gain_cycles,mae_gain_percent,median_paired_gain,wins,ties,losses,wilcoxon_statistic,p_value,p_holm_global,significant_global,p_holm_within_batch,significant_within_batch,direction
+batch2,Batch 2,0.2,latent_diversity,Latent diversity,20,416.2387855529785,240.04532165527343,176.19346389770507,42.329900531405265,191.98323822021484,16,0,4,15.0,0.0002613067626953125,0.016462326049804688,True,0.0054874420166015625,True,improvement

@@ -1,0 +1,49 @@
+{
+  "input_file": "/mnt/e/Li_Ion_Battary_3/active_cell_battery_project/data/processed/stanford_mit_1dcnn_curves.npz",
+  "device": "cuda",
+  "input_shape": [
+    124,
+    9,
+    1000
+  ],
+  "channel_names": [
+    "Qdlin_cycle10",
+    "Qdlin_cycle100",
+    "delta_Qdlin_100_minus_10",
+    "Tdlin_cycle10",
+    "Tdlin_cycle100",
+    "delta_Tdlin_100_minus_10",
+    "dQdV_cycle10",
+    "dQdV_cycle100",
+    "delta_dQdV_100_minus_10"
+  ],
+  "latent_dimension": 128,
+  "methods": [
+    "random",
+    "uncertainty",
+    "latent_diversity",
+    "latent_hybrid"
+  ],
+  "budget_fractions": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "n_repeats": 20,
+  "validation_fraction": 0.2,
+  "max_epochs": 200,
+  "patience": 25,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "dropout_rate": 0.25,
+  "mc_passes": 20,
+  "hybrid_alpha": 0.5,
+  "selection_protocol": "CNN retrained only on currently labeled cells at every acquisition round",
+  "initial_pool_protocol": "Target-independent random initial pool shared across all methods within each batch and repeat",
+  "random_seed": 2026
+}
